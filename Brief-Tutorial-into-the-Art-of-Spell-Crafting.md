@@ -19,14 +19,29 @@
 /lua a=12; for b=1,10 do print(a*b); end
 ```
 
-## Inspecting a Block
+## Printing the Wizard's Position
+```lua
+/lua print(spell.owner.pos)
+```
+
+## Printing the Spell's Position
+```lua
+/lua print(spell.pos)
+```
+
+## Inspecting tha Block at the Spell's Position
 ```lua
 /lua print(inspect(spell.block))
 ```
 
-## Inspecting the Wizard
+## Inspecting the Wizard's Main Hand
 ```lua
-/lua print(inspect(spell.owner))
+/lua print(inspect(spell.owner.mainHand))
+```
+
+## Inspecting the Wizard (into Depth 2)
+```lua
+/lua print(inspect(spell.owner, {depth=2}))
 ```
 
 ## Placing or Replacing a Block
@@ -48,7 +63,6 @@
 ```lua
 /lua while true do spell:execute("/particle instantSpell ~ ~ ~ 0 0 0 0 1 force"); sleep(1); end
 ```
-
 
 
 
