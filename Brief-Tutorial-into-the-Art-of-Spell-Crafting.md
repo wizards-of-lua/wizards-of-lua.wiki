@@ -34,7 +34,7 @@
 /lua print(inspect(spell.block))
 ```
 
-## Inspecting the Wizard's Main Hand
+## Inspecting the Item in the Wizard's Main Hand
 ```lua
 /lua print(inspect(spell.owner.mainHand))
 ```
