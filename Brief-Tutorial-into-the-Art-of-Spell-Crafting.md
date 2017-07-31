@@ -19,7 +19,7 @@
 /lua a=12; for b=1,10 do print(a*b); end
 ```
 
-## Printing the Wizard's Position
+## Printing the Wizard's (your own) Position
 ```lua
 /lua print(spell.owner.pos)
 ```
