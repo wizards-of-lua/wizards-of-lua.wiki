@@ -64,7 +64,14 @@
 /lua while true do spell:execute("/particle instantSpell ~ ~ ~ 0 0 0 0 1 force"); sleep(1); end
 ```
 
+## Listing a Active Spells 
+```lua
+/wol spell list
+```
 
-
+## Breaking an Active Spell 
+```lua
+/wol spell break <Spell-ID>
+```
 
 
