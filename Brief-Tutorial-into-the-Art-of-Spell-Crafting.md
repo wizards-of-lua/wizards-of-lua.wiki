@@ -36,7 +36,7 @@
 
 ## Inspecting the Item in the Wizard's Main Hand
 ```lua
-/lua print(inspect(spell.owner.mainHand))
+/lua print(inspect(spell.owner.mainhand))
 ```
 
 ## Inspecting the Wizard (into Depth 2)
@@ -46,12 +46,12 @@
 
 ## Placing or Replacing a Block
 ```lua
-/lua spell.block="diamond_ore"
+/lua spell.block=Blocks.get("diamond_ore")
 ```
 
 ## Creating a Pillar of Blocks
 ```lua
-/lua b="diamond_ore"; dir="UP"; h=10; for i=1,h do spell.block=b; spell:move(dir); end
+/lua b=Blocks.get("diamond_ore"); dir="UP"; h=10; for i=1,h do spell.block=b; spell:move(dir); end
 ```
 
 ## Copying a Block (simple)
@@ -71,7 +71,7 @@
 
 ## Breaking an Active Spell 
 ```lua
-/wol spell break <Spell-ID>
+/wol spell break bySid <Spell-ID>
 ```
 
 
